@@ -1,0 +1,85 @@
+/* About page only. Shared styles live in site.css. */
+
+/* ============================================
+   Introduction
+   ============================================ */
+#About_introduction {
+  display: flex;
+  align-items: center;
+  gap: clamp(2rem, 6.9vw, 6.25rem);
+  padding: 80px var(--pad-x);
+}
+#Remy_introduction { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 28px; }
+#Eyebrow { font-family: var(--sans); }
+#Description { font-size: 18px; line-height: 1.6; color: var(--muted); }
+#Signature { font-family: var(--serif); font-size: 36px; font-style: italic; color: var(--green); }
+
+#image_1 {
+  position: relative;
+  flex: none;
+  height: clamp(380px, 38vw, 547px);
+  aspect-ratio: 0.67;
+  overflow: hidden;
+}
+#image_1 img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* ============================================
+   Background
+   ============================================ */
+#Personal_approach {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(2rem, 6.9vw, 6.25rem);
+  padding: 72px var(--pad-x);
+  background: var(--mist);
+}
+#Section_label { display: flex; flex-direction: column; gap: 18px; flex: none; width: clamp(200px, 19.5vw, 280px); }
+#Heading { font-size: clamp(1.75rem, 2.5vw, 2.25rem); color: var(--ink); }
+
+#Approach_statement { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 28px; }
+#Heading_0 { font-size: clamp(2rem, 3.6vw, 3.25rem); color: var(--ink); }
+#Description_0 { font-size: 16px; line-height: 1.6; color: var(--muted); }
+#Description_0 p + p { margin-top: 1em; }
+
+/* ============================================
+   Science meets spirit
+   ============================================ */
+#Science_meets_spirit { display: flex; flex-direction: column; gap: 48px; padding: 88px var(--pad-x); }
+#Section_introduction { display: flex; align-items: flex-end; gap: 32px; }
+#Title { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+#Heading_1 { font-size: clamp(2.5rem, 4.6vw, 4.125rem); color: var(--ink); }
+#Context { flex: none; width: clamp(240px, 23.6vw, 340px); }
+#Description_1 { font-size: 16px; line-height: 1.6; color: var(--muted); }
+#Divider { height: 1px; background: var(--line); }
+
+/* ============================================
+   Closing invitation
+   ============================================ */
+#Closing_invitation {
+  display: flex;
+  align-items: center;
+  gap: clamp(2rem, 6.9vw, 6.25rem);
+  padding: 80px var(--pad-x);
+  background: var(--butter);
+}
+#Invitation { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+#Heading_2 { font-size: clamp(2.25rem, 4.4vw, 4rem); color: var(--ink); }
+#Next_step { flex: none; width: clamp(200px, 23.6vw, 340px); }
+
+/* ============================================
+   Mobile and tablet (960px and below)
+   ============================================ */
+@media (max-width: 960px) {
+  #About_introduction { flex-direction: column; align-items: flex-start; gap: 32px; padding-block: 40px 56px; }
+  #image_1 { width: min(100%, 420px); height: auto; }
+
+  #Personal_approach { flex-direction: column; gap: 28px; padding-block: 48px; }
+  #Section_label { width: 100%; }
+
+  #Science_meets_spirit { gap: 32px; padding-block: 56px; }
+  #Section_introduction { flex-direction: column; align-items: flex-start; gap: 24px; }
+  #Context { width: 100%; }
+
+  #Closing_invitation { flex-direction: column; align-items: flex-start; gap: 32px; padding-block: 56px; }
+  #Next_step { width: auto; }
+}

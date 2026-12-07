@@ -1,0 +1,164 @@
+/* Corporate Services page only. Shared styles live in site.css. */
+
+/* ============================================
+   Hero
+   ============================================ */
+#Corporate_hero {
+  display: flex;
+  align-items: stretch;
+  min-height: clamp(520px, 50vw, 720px);
+  background: var(--green);
+}
+
+#Workplace_introduction {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 28px;
+  padding: 80px 72px 80px var(--pad-x);
+}
+#Workplace_introduction > #Eyebrow { color: var(--butter); }
+#Heading { font-size: clamp(2.75rem, 6.25vw, 5.625rem); color: var(--cream); }
+#Description { font-size: 18px; line-height: 1.6; color: var(--pale); }
+#Primary_action { padding-top: 12px; }
+#Availability { font-size: 12px; color: #cfdacd; }
+
+#Editorial_photograph {
+  position: relative;
+  flex: 0 0 min(47.2%, 680px);
+  border-radius: 2px;
+  overflow: hidden;
+}
+#Editorial_photograph img,
+#Editorial_photograph_0 img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ============================================
+   Why it matters
+   ============================================ */
+#Workplace_value {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(2rem, 6.9vw, 6.25rem);
+  padding: 80px var(--pad-x);
+}
+#Section_label { display: flex; flex-direction: column; gap: 20px; flex: none; width: clamp(200px, 19.5vw, 280px); }
+#Short_statement { font-size: 30px; line-height: 1.2; color: var(--green); }
+
+#Workplace_context { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+#Heading_0 { font-size: clamp(2rem, 3.7vw, 3.3125rem); color: var(--ink); }
+#Description_0 { font-size: 16px; line-height: 1.6; color: var(--muted); }
+#Description_0 p + p { margin-top: 1em; }
+#Description_1 { font-size: 15px; line-height: 1.6; color: var(--muted); }
+#Description_0 a {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#Description_0 a:hover { opacity: 0.7; }
+
+/* ============================================
+   Formats
+   ============================================ */
+#Service_formats {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 24px var(--pad-x) 88px;
+}
+#Divider, #Divider_0, #Divider_1, #Divider_2, #Divider_3 { height: 1px; background: var(--line); }
+#Heading_1 { font-size: clamp(2.25rem, 4vw, 3.625rem); }
+
+#Formats { display: flex; align-items: stretch; gap: 24px; }
+.format {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 24px;
+  padding: 30px;
+  background: #f0f1ec;
+}
+.format h3 { font-size: clamp(1.75rem, 2.7vw, 2.4375rem); color: var(--ink); }
+.format p:not(:last-child) { font-size: 17px; line-height: 1.6; color: var(--muted); }
+.format p:last-child { font-size: 13px; line-height: 1.5; color: var(--green); }
+
+/* ============================================
+   What to expect
+   ============================================ */
+#What_to_expect {
+  display: flex;
+  align-items: center;
+  gap: clamp(2rem, 5.5vw, 5rem);
+  padding: 80px var(--pad-x);
+  background: var(--mist);
+}
+#Editorial_photograph_0 {
+  position: relative;
+  flex: 0 0 min(530px, 36.8%);
+  aspect-ratio: 530 / 540;
+  border-radius: 2px;
+  overflow: hidden;
+}
+#Session_overview { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+#Heading_5 { font-size: clamp(2.25rem, 4.3vw, 3.875rem); }
+#Description_5, #Description_6 { font-size: 18px; line-height: 1.6; color: var(--muted); }
+#Description_6 p + p { margin-top: 1em; }
+
+/* ============================================
+   Closing invitation
+   ============================================ */
+#Closing_invitation {
+  display: flex;
+  align-items: center;
+  gap: clamp(2rem, 6.9vw, 6.25rem);
+  padding: 80px var(--pad-x);
+  background: var(--butter);
+}
+#Invitation { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+#Heading_6 {
+  font-family: var(--sans);
+  font-size: clamp(1.375rem, 2.2vw, 2rem);
+  line-height: 1.6;
+  color: var(--muted);
+}
+#Next_step {
+  flex: none;
+  width: clamp(240px, 23.6vw, 340px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+#Description_7 { font-size: 18px; line-height: 1.6; color: var(--muted); }
+
+/* ============================================
+   Mobile and tablet (960px and below)
+   ============================================ */
+@media (max-width: 960px) {
+  #Corporate_hero { flex-direction: column; min-height: 0; }
+  #Workplace_introduction { padding: 40px var(--pad-x) 48px; gap: 24px; }
+  #Heading { font-size: clamp(2.5rem, 11vw, 3.5rem); }
+  #Editorial_photograph { flex: none; width: 100%; aspect-ratio: 680 / 720; }
+
+  #Workplace_value { flex-direction: column; gap: 28px; padding-block: 56px; }
+  #Section_label { width: 100%; }
+  #Short_statement br { display: none; }
+
+  #Service_formats { padding-block: 24px 56px; }
+  #Formats { flex-direction: column; }
+
+  #What_to_expect { flex-direction: column; align-items: stretch; gap: 32px; padding-block: 56px; }
+  #Editorial_photograph_0 { flex: none; width: 100%; }
+
+  #Closing_invitation { flex-direction: column; align-items: flex-start; gap: 32px; padding-block: 56px; }
+  #Next_step { width: auto; }
+}

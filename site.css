@@ -1,0 +1,282 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..600&family=Instrument+Serif&display=swap");
+
+/* ============================================
+   Tokens
+   ============================================ */
+:root {
+  --green: #294438;
+  --green-dark: #1f3329;
+  --ink: #202722;
+  --muted: #626b64;
+  --line: #d3d9d1;
+  --bg: #fafaf7;
+  --mist: #e8ede7;
+  --butter: #eee7ab;
+  --cream: #f5f5ec;
+  --pale: #dce4da;
+  --pale-note: #c7d1c5;
+  --rule-on-dark: #ffffff30;
+
+  --sans: "DM Sans", system-ui, sans-serif;
+  --serif: "Instrument Serif", Georgia, serif;
+
+  /* Side padding: 20-80px, and content stops growing past 1280px */
+  --pad-x: max(clamp(1.25rem, 5.5vw, 5rem), calc((100% - 1280px) / 2));
+}
+
+/* ============================================
+   Base
+   ============================================ */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+img, svg { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; background: none; border: 0; }
+
+a:focus-visible,
+.nav-toggle:focus-visible + .nav-toggle-label {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.text { overflow-wrap: break-word; }
+
+h1, h2, h3, blockquote {
+  font-family: var(--serif);
+  font-weight: 400;
+  line-height: 1.04;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Section eyebrows (small uppercase labels) */
+[id^="Eyebrow"] {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.3;
+  text-transform: uppercase;
+  color: var(--green);
+}
+
+
+/* ============================================
+   Buttons and links
+   ============================================ */
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 28px;
+  height: 54px;
+  padding: 0 24px;
+  background: var(--green);
+  border-radius: 2px;
+  transition: background-color 0.2s;
+}
+.button:hover { background: var(--green-dark); }
+.button--light { background: var(--butter); }
+.button--light:hover { background: #e2da8f; }
+.button.button--light .text { color: var(--ink); }
+.button .text {
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+  text-decoration: underline; /* matches the original design; remove if unwanted */
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  transition: opacity 0.2s;
+}
+.text-link:hover { opacity: 0.7; }
+.text-link .text {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--green);
+}
+
+[id^="arrow-up-right"] {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 16px;
+  height: 16px;
+}
+[id^="arrow-up-right"] svg { width: 9px; height: 9px; }
+
+/* ============================================
+   Header and navigation
+   ============================================ */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 112px;
+  padding-inline: var(--pad-x);
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Logo mark: two overlapping ovals */
+#Breath_mark, #Breath_mark_0 {
+  display: flex;
+  align-items: center;
+  width: 38px;
+  height: 40px;
+  padding: 0 7px;
+  flex: none;
+}
+#Breath_mark > div, #Breath_mark_0 > div {
+  flex: none;
+  width: 26px;
+  height: 36px;
+  margin: 0 -7px;
+  border: 1px solid var(--green);
+  border-radius: 50%;
+}
+#Breath_mark_0 > div { border-color: var(--butter); }
+
+#Wordmark { display: flex; flex-direction: column; gap: 3px; }
+#Brand_name { font-family: var(--serif); font-size: 29px; line-height: 1.1; color: var(--ink); }
+#Practice { font-size: 10px; color: var(--green); }
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 2.4vw, 34px);
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding-top: 10px;
+}
+.nav-item .text { font-size: 14px; font-weight: 400; color: var(--muted); white-space: nowrap; }
+.nav-item.is-active .text { font-weight: 600; color: var(--green); }
+.nav-item > div { height: 2px; }
+.nav-item.is-active > div { background: var(--green); }
+a.nav-item:hover .text { color: var(--green); }
+
+/* Mobile menu controls are hidden on desktop */
+.nav-toggle, .nav-toggle-label { display: none; }
+
+/* ============================================
+   Footer
+   ============================================ */
+#Contact_and_footer {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  padding: 64px var(--pad-x) 28px;
+  background: var(--green);
+}
+#Contact { display: flex; gap: clamp(2rem, 5.5vw, 5rem); }
+#Contact_and_footer [id^="Eyebrow"] { color: var(--butter); }
+
+#Identity { flex: none; width: clamp(260px, 28vw, 400px); display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+#Brand_0 .text { font-family: var(--serif); font-size: 34px; line-height: 1.1; color: var(--cream); }
+#Identity > span { font-size: 11px; color: var(--butter); }
+#Identity p { font-size: 15px; line-height: 1.6; color: var(--pale); }
+
+#Contact_details { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+#Email_address { font-size: 17px; color: var(--cream); overflow-wrap: anywhere; }
+#Contact_details p { font-size: 14px; line-height: 1.6; color: var(--pale); }
+
+#Explore { flex: none; width: 180px; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+[id^="Page_link"] { font-size: 14px; color: var(--cream); }
+#Explore a:hover, #Email_address:hover { opacity: 0.7; }
+
+#Contact_and_footer > div:nth-child(2) { height: 1px; background: var(--rule-on-dark); }
+#Footer_note { display: flex; justify-content: space-between; gap: 16px; font-size: 12px; color: var(--pale-note); }
+/* ============================================
+   Mobile and tablet (960px and below)
+   ============================================ */
+@media (max-width: 960px) {
+  :root { --pad-x: 1.25rem; }
+
+  /* Header and tap-to-open menu */
+  .site-header { min-height: 72px; }
+
+  .nav-toggle {
+    display: block;
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+  }
+  .nav-toggle-label {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin-right: -10px;
+    cursor: pointer;
+  }
+  .nav-toggle-bars,
+  .nav-toggle-bars::before,
+  .nav-toggle-bars::after {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: var(--green);
+    transition: transform 0.2s, background-color 0.2s;
+  }
+  .nav-toggle-bars { position: relative; }
+  .nav-toggle-bars::before, .nav-toggle-bars::after { content: ""; position: absolute; left: 0; }
+  .nav-toggle-bars::before { top: -7px; }
+  .nav-toggle-bars::after { top: 7px; }
+  .nav-toggle:checked + .nav-toggle-label .nav-toggle-bars { background: transparent; }
+  .nav-toggle:checked + .nav-toggle-label .nav-toggle-bars::before { transform: translateY(7px) rotate(45deg); }
+  .nav-toggle:checked + .nav-toggle-label .nav-toggle-bars::after { transform: translateY(-7px) rotate(-45deg); }
+
+  .site-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 4px var(--pad-x) 24px;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.05);
+  }
+  .nav-toggle:checked ~ .site-nav { display: flex; }
+
+  .nav-item { padding: 16px 0 0; border-bottom: 1px solid var(--line); }
+  .nav-item .text { font-size: 16px; }
+  .site-nav .button { justify-content: space-between; margin-top: 20px; }
+
+  #Contact_and_footer { padding-block: 48px 24px; gap: 40px; }
+  #Contact { flex-direction: column; gap: 40px; }
+  #Identity, #Explore { width: 100%; }
+  #Footer_note { flex-direction: column; gap: 8px; }
+}
