@@ -1,0 +1,203 @@
+/* Home page only. Shared styles live in site.css. */
+
+/* Body copy used across sections */
+#Description, #Description_0, #Description_1, #Description_2 {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+#Benefits [id^="Eyebrow"] { color: var(--butter); }
+
+/* ============================================
+   Hero
+   ============================================ */
+#Hero {
+  display: flex;
+  align-items: center;
+  gap: 64px;
+  padding: 72px var(--pad-x);
+}
+
+#Introduction {
+  flex: 1 1 0;
+  min-width: 0;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 40px;
+  padding-top: 44px;
+}
+#Heading { font-size: clamp(2.75rem, 6.2vw, 5.5625rem); color: var(--ink); }
+
+#Supporting_copy { display: flex; flex-direction: column; gap: 30px; max-width: 530px; }
+#Actions { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; }
+
+#image_2 {
+  flex: none;
+  height: clamp(380px, 41.6vw, 599px);
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+}
+#image_2 img { width: 100%; height: 100%; object-fit: cover; }
+
+/* ============================================
+   The practice
+   ============================================ */
+#Approach_statement {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(2rem, 6.9vw, 6.25rem);
+  padding: 60px var(--pad-x) 72px;
+  background: var(--mist);
+}
+#Section_label { display: flex; flex-direction: column; gap: 16px; flex: none; width: clamp(200px, 19.5vw, 280px); }
+#Supporting_label { font-family: var(--serif); font-size: 28px; color: var(--green); }
+#Statement { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+#Heading_0 { font-size: clamp(1.875rem, 3.3vw, 3rem); }
+
+/* ============================================
+   Services
+   ============================================ */
+#Services { padding: 96px var(--pad-x); }
+#Service_offerings { display: flex; gap: clamp(2rem, 4.4vw, 4rem); }
+
+.service {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  padding-top: 23px;
+  border-top: 1px solid var(--line);
+}
+#Eyebrow_1 { min-height: 1.3em; } /* keeps the two headings aligned on desktop */
+#Heading_1, #Heading_2 { font-size: clamp(2.25rem, 3.3vw, 3rem); }
+#Service_action, #Service_action_0 { padding-top: 12px; }
+
+/* ============================================
+   Benefits
+   ============================================ */
+#Benefits {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(2rem, 6.7vw, 6rem);
+  padding: 88px var(--pad-x);
+  background: var(--green);
+}
+#Benefits_introduction {
+  flex: none;
+  width: clamp(280px, 33vw, 480px);
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+#Heading_3 { font-size: clamp(2.25rem, 4.6vw, 4.125rem); color: var(--cream); }
+
+#Breath_illustration { position: relative; width: 220px; height: 150px; flex: none; }
+#Breath_cycle_1, #Breath_cycle_2, #Breath_cycle_3 {
+  position: absolute;
+  top: 10px;
+  width: 125px;
+  height: 125px;
+  border: 1px solid var(--butter);
+  border-radius: 50%;
+}
+#Breath_cycle_1 { left: 0; }
+#Breath_cycle_2 { left: 50px; }
+#Breath_cycle_3 { left: 100px; }
+
+#Potential_benefits { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+#Potential_benefits > div > div:first-child { height: 1px; background: var(--rule-on-dark); }
+#Potential_benefits > div > div:last-child {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 0;
+}
+#Potential_benefits > div > div > span:first-child { font-size: 12px; color: var(--butter); }
+#Potential_benefits > div > div > span:last-child {
+  flex: 1;
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 2vw, 1.8125rem);
+  color: var(--cream);
+}
+#Description_3 { margin-top: 24px; font-size: 13px; line-height: 1.6; color: var(--pale); }
+
+/* ============================================
+   Client feedback
+   ============================================ */
+#Client_experience {
+  display: flex;
+  align-items: center;
+  gap: clamp(2rem, 5.5vw, 5rem);
+  padding: 96px var(--pad-x);
+}
+#IMG_0883_1 {
+  position: relative;
+  flex: 0 0 min(501px, 40%);
+  aspect-ratio: 1.06;
+  overflow: hidden;
+}
+#__37 {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+#Client_feedback { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 28px; }
+#Heading_4 { font-size: clamp(1.75rem, 2.9vw, 2.625rem); }
+#Divider_4 { height: 1px; background: var(--line); }
+#Client_name { font-size: 12px; color: var(--green); }
+
+/* ============================================
+   Closing invitation
+   ============================================ */
+#Closing_invitation {
+  display: flex;
+  align-items: center;
+  gap: clamp(2rem, 6.9vw, 6.25rem);
+  padding: 80px var(--pad-x);
+  background: var(--butter);
+}
+#Invitation { flex: 1 1 0; min-width: 0; }
+#Heading_5 { font-size: clamp(2.25rem, 4.4vw, 4rem); }
+#Next_step { flex: none; width: clamp(200px, 23.6vw, 340px); }
+
+
+/* ============================================
+   Mobile and tablet (960px and below)
+   ============================================ */
+@media (max-width: 960px) {
+  /* Stack the sections */
+  #Hero {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    padding-block: 40px 48px;
+  }
+  #Introduction { padding-top: 0; gap: 28px; }
+  #Heading { font-size: clamp(2.5rem, 11vw, 3.5rem); }
+  #image_2 { width: 100%; height: auto; aspect-ratio: 4 / 5; }
+
+  #Approach_statement { flex-direction: column; gap: 28px; padding-block: 48px; }
+  #Section_label { width: 100%; }
+
+  #Services { padding-block: 56px; }
+  #Service_offerings { flex-direction: column; gap: 48px; }
+  .service { width: 100%; }
+  #Eyebrow_1 { display: none; }
+
+  #Benefits { flex-direction: column; gap: 40px; padding-block: 56px 48px; }
+  #Benefits_introduction { width: 100%; }
+  .decor { display: none; }
+  #Potential_benefits { width: 100%; }
+
+  #Client_experience { flex-direction: column; align-items: stretch; gap: 32px; padding-block: 56px; }
+  #IMG_0883_1 { flex: none; width: 100%; }
+
+  #Closing_invitation { flex-direction: column; align-items: flex-start; gap: 32px; padding-block: 56px; }
+  #Next_step { width: auto; }
+}

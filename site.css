@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..600&family=Instrument+Serif&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400..600;1,400..600&family=Instrument+Serif:ital@0;1&display=swap");
 
 /* ============================================
    Tokens
@@ -185,6 +185,35 @@ a.nav-item:hover .text { color: var(--green); }
 
 /* Mobile menu controls are hidden on desktop */
 .nav-toggle, .nav-toggle-label { display: none; }
+
+/* ============================================
+   Announcement bar (under the header, scrolls with the page)
+   ============================================ */
+.announcement {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px 16px;
+  padding: 10px var(--pad-x);
+  background: var(--butter);
+  color: var(--ink);
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.4;
+  text-align: center;
+}
+.announcement a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: opacity 0.2s;
+}
+.announcement a:hover { opacity: 0.7; }
 
 /* ============================================
    Footer
